@@ -1,0 +1,28 @@
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+modules.xml
+.gradle/
+build/
+local.properties
+
+# Keystore files
+*.jks
+keystore.properties
+
+# Log files
+*.log
+
+# Heap Dumps
+*.hprof
+*.hprof.old
+
+# Android Profiler Captures
+captures/
+
+# Google Services
+app/google-services.json
+
+# Environment files
+.env
